@@ -1,0 +1,80 @@
+html{
+    box-sizing: border-box;
+    font-size: 100%;
+}
+
+*, *::before, *::after{
+    box-sizing: inherit;
+
+}
+
+
+body{
+    background-color: rgb(88, 87, 87);
+    /* ne sme bela da bude pozadina */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.blog-post-card{
+    background: white;
+    border-radius: 20px;
+    width: clamp(300px, 70vw, 500px);
+    text-align: center;
+    box-shadow: 0 10px 15px rgba(68, 67, 67, 0.7);
+}
+
+.blog-post-card:hover{
+    box-shadow: 10px 10px 20px rgba(0, 25, 34, 0.7);
+    transform: translateY(2px);
+    transition: all 0.4s ease;
+}
+
+.post-img{
+    width: 100%;
+    border-bottom: 7px solid lightblue;
+}
+
+img{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.post-content{
+    padding: 1.5rem;
+}
+
+.post-title, .post-excerpt{
+    color: rgb(36, 35, 35); 
+    /* must be a color other than the default */
+}
+
+.read-more{
+    color: rgb(36, 35, 35); /* must be a color other than the default */
+    margin: 1rem;
+    padding: 0.7rem;
+    border-radius: 20px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: lightblue;
+}
+
+.read-more:hover{
+    background-color: rgb(33, 35, 36);
+    color: white;
+    box-shadow: 0 7px 15px rgba(68, 67, 67, 0.5);
+    transition: all 0.5s ease;
+}
+
+h2{
+    border-bottom: 2px solid lightblue;
+    padding-bottom: 1rem;
+    
+}
